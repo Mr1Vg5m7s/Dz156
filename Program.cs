@@ -14,10 +14,10 @@ namespace At_day__at_night
             Console.BackgroundColor = ConsoleColor.Black;
             Console.ForegroundColor = ConsoleColor.Yellow;
             //1
-            //Money m = new Money(10, 50);
-            // m.addmoney(5, 75);
-            //m.removeMoney(3, 20);
-            //m.Show();
+            Money m = new Money(10, 50);
+             m.addmoney(5, 75);
+            m.removeMoney(3, 20);
+            m.Show();
 
             //5
             //Course c = new Course("Math", 6);
@@ -26,7 +26,7 @@ namespace At_day__at_night
             //Console.WriteLine(oc.ToString());
 
             //6
-            List<Product> products = new List<Product>();
+            List<Product2> products = new List<Product2>();
 
             Electronics e = new Electronics { name = "Phone", Price = 10000 };
             Furniture f = new Furniture { name = "Table", Price = 5000 };

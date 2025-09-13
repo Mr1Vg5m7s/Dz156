@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Dz156;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -31,6 +32,29 @@ namespace Dz156
             Console.WriteLine($"{money}.{kopecks}");
         }
     }
+
+    ///////////////
+    class Product : Money
+    {
+        public string Name { get; set; }
+        public Money Price { get; set; }
+
+        public Product(int money, int kopecks, string name, Money price): base(money, kopecks)
+        {
+            Name = name;
+            Price = price;
+        }
+
+        public void RedukePrice(int money, int kopecks)
+        {
+            Price.removeMoney(money, kopecks);
+        }
+
+
+        public new void Show()
+        {
+            Console.Write($"{Name}: ");
+            Price.Show();
+        }
+    }
 }
-///////////////
-  
